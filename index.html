@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DFG Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="DFG Gallery 首页">
+        <span class="brand-mark"></span>
+        <span>DFG's Gallery</span>
+      </a>
+      <div class="nav-links">
+        <a href="#featured">精选</a>
+        <a href="#gallery">画廊</a>
+        <a href="#about">关于</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Anime Illustration Portfolio</p>
+        <h1 id="hero-title">拟作品集</h1>
+        <p class="intro">
+          收集原创角色、头像练习和二创插画作品。以低饱和色调与干净留白呈现，让角色、情绪和光线成为视线的中心。
+        </p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#gallery">浏览作品</a>
+          <a class="ghost-link" href="#about">了解画师</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="精选作品预览">
+        <button class="hero-card preview-trigger" data-src="images/art-01.png" data-title="小憩" data-category="插画">
+          <img src="images/art-01.png" alt="插画作品：小憩">
+        </button>
+        <button class="hero-card hero-card-small preview-trigger" data-src="images/art-03.png" data-title="EW立绘" data-category="立绘">
+          <img src="images/art-03.png" alt="立绘作品：EW立绘">
+        </button>
+      </div>
+    </section>
+
+    <section class="section" id="featured" aria-labelledby="featured-title">
+      <div class="section-heading">
+        <p class="eyebrow">Featured</p>
+        <h2 id="featured-title">精选作品</h2>
+      </div>
+      <div class="featured-grid">
+        <article class="featured-item">
+          <button class="image-button preview-trigger" data-src="images/art-02.png" data-title="斯卡蒂立绘练习" data-category="插画">
+            <img src="images/art-02.png" alt="插画作品：斯卡蒂立绘练习">
+          </button>
+          <div>
+            <span>插画</span>
+            <h3>斯卡蒂立绘练习</h3>
+          </div>
+        </article>
+        <article class="featured-item">
+          <button class="image-button preview-trigger" data-src="images/art-04.png" data-title="夏日加斯科涅" data-category="插画">
+            <img src="images/art-04.png" alt="插画作品：夏日加斯科涅">
+          </button>
+          <div>
+            <span>插画</span>
+            <h3>夏日加斯科涅</h3>
+          </div>
+        </article>
+        <article class="featured-item">
+          <button class="image-button preview-trigger" data-src="images/art-05.png" data-title="恍惚" data-category="头像练习">
+            <img src="images/art-05.png" alt="头像练习作品：恍惚">
+          </button>
+          <div>
+            <span>头像练习</span>
+            <h3>恍惚</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <p class="eyebrow">Gallery</p>
+        <h2 id="gallery-title">作品画廊</h2>
+      </div>
+
+      <div class="gallery-pager" aria-label="作品翻页">
+        <button class="page-arrow page-arrow-left" id="prev-page" type="button" aria-label="上一页作品">&lt;</button>
+        <div class="masonry" id="masonry">
+          <article class="art-card" data-category="插画">
+            <button class="image-button preview-trigger" data-src="images/art-01.png" data-title="小憩" data-category="插画">
+              <img src="images/art-01.png" alt="插画作品：小憩">
+            </button>
+            <div class="card-meta"><span>插画</span><strong>小憩</strong></div>
+          </article>
+          <article class="art-card tall" data-category="插画">
+            <button class="image-button preview-trigger" data-src="images/art-02.png" data-title="斯卡蒂立绘练习" data-category="插画">
+              <img src="images/art-02.png" alt="插画作品：斯卡蒂立绘练习">
+            </button>
+            <div class="card-meta"><span>插画</span><strong>斯卡蒂立绘练习</strong></div>
+          </article>
+          <article class="art-card" data-category="立绘">
+            <button class="image-button preview-trigger" data-src="images/art-03.png" data-title="EW立绘" data-category="立绘">
+              <img src="images/art-03.png" alt="立绘作品：EW立绘">
+            </button>
+            <div class="card-meta"><span>立绘</span><strong>EW立绘</strong></div>
+          </article>
+          <article class="art-card wide" data-category="插画">
+            <button class="image-button preview-trigger" data-src="images/art-04.png" data-title="夏日加斯科涅" data-category="插画">
+              <img src="images/art-04.png" alt="插画作品：夏日加斯科涅">
+            </button>
+            <div class="card-meta"><span>插画</span><strong>夏日加斯科涅</strong></div>
+          </article>
+          <article class="art-card tall" data-category="头像练习">
+            <button class="image-button preview-trigger" data-src="images/art-05.png" data-title="恍惚" data-category="头像练习">
+              <img src="images/art-05.png" alt="头像练习作品：恍惚">
+            </button>
+            <div class="card-meta"><span>头像练习</span><strong>恍惚</strong></div>
+          </article>
+          <article class="art-card" data-category="插画">
+            <button class="image-button preview-trigger" data-src="images/art-06.png" data-title="小猫相拥" data-category="插画">
+              <img src="images/art-06.png" alt="插画作品：小猫相拥">
+            </button>
+            <div class="card-meta"><span>插画</span><strong>小猫相拥</strong></div>
+          </article>
+        </div>
+        <button class="page-arrow page-arrow-right" id="next-page" type="button" aria-label="下一页作品">&gt;</button>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about-profile">
+        <img class="about-avatar" src="images/pfp.png" alt="画师头像">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">关于画师</h2>
+        </div>
+      </div>
+      <div class="about-content">
+        <p>
+          DFG(wasTaken) 南京传媒之光，南传最强枪炮师，画笔粘手者，眼镜佩戴者，只有可怜的 2 年绘画经验，被绘圈所唾弃的底层十八线画手，人称王大枪。
+        </p>
+        <div class="social-links" aria-label="社交链接">
+          <a class="social-link" href="https://www.pixiv.net/users/69990999" target="_blank" rel="noopener noreferrer">Pixiv</a>
+          <a class="social-link" href="https://www.douyin.com/user/MS4wLjABAAAAjtTakZMSE2cKq9NMgNeRCmDd0iWMYJhz1nxQK4y14ZCOjsznvXKQrR9E9YVCtZ2W" target="_blank" rel="noopener noreferrer">抖音</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <button class="lightbox-close" type="button" aria-label="关闭预览">&times;</button>
+    <div class="lightbox-panel">
+      <img id="lightbox-image" src="" alt="">
+      <div class="lightbox-caption">
+        <span id="lightbox-category"></span>
+        <strong id="lightbox-title"></strong>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
